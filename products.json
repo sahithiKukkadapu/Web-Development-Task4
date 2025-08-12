@@ -1,0 +1,95 @@
+[
+  {
+    "name": "Laptop",
+    "price": 999,
+    "category": "Electronics",
+    "rating": 4.5
+  },
+  {
+    "name": "T-Shirt",
+    "price": 25,
+    "category": "Clothing",
+    "rating": 4.2
+  },
+  {
+    "name": "Headphones",
+    "price": 199,
+    "category": "Electronics",
+    "rating": 4.8
+  },
+  {
+    "name": "Shoes",
+    "price": 59,
+    "category": "Clothing",
+    "rating": 4.3
+  },
+  {
+    "name": "Smartphone",
+    "price": 699,
+    "category": "Electronics",
+    "rating": 4.6
+  },
+
+
+  {
+    "name": "Laptop",
+    "price": 999,
+    "category": "Electronics",
+    "rating": 4.5
+  },
+  {
+    "name": "T-Shirt",
+    "price": 25,
+    "category": "Clothing",
+    "rating": 4.2
+  },
+  {
+    "name": "Headphones",
+    "price": 199,
+    "category": "Electronics",
+    "rating": 4.8
+  },
+  {
+    "name": "Shoes",
+    "price": 59,
+    "category": "Clothing",
+    "rating": 4.3
+  },
+  {
+    "name": "Smartphone",
+    "price": 699,
+    "category": "Electronics",
+    "rating": 4.6
+  },
+  {
+    "name": "Smartwatch",
+    "price": 299,
+    "category": "Electronics",
+    "rating": 4.4
+  },
+  {
+    "name": "Jacket",
+    "price": 89,
+    "category": "Clothing",
+    "rating": 4.1
+  },
+  {
+    "name": "Bluetooth Speaker",
+    "price": 149,
+    "category": "Electronics",
+    "rating": 4.5
+  },
+  {
+    "name": "Sneakers",
+    "price": 75,
+    "category": "Clothing",
+    "rating": 4.3
+  },
+  {
+    "name": "Tablet",
+    "price": 399,
+    "category": "Electronics",
+    "rating": 4.6
+  }
+
+]
